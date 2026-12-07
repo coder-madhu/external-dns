@@ -17,7 +17,7 @@ limitations under the License.
 package txt
 
 // Verification tests for the review of kubernetes-sigs/external-dns#7035.
-// Not intended for upstream.
+// Not intended for upstream; fork CI only.
 
 import (
 	"context"
